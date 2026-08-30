@@ -1,116 +1,131 @@
+<div align="center">
+
 # Felipe Barros Moura
 
-**Software Engineer · Backend · Cloud Infrastructure · Distributed Systems · AI**
+### Software Engineer · Backend · Cloud Infrastructure · Distributed Systems · AI
 
-Based in Vancouver, Canada 🇨🇦
+Vancouver, Canada 🇨🇦
 
-I build software across backend systems, cloud infrastructure, AI/search, networking, and native applications.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Felipe%20Barros%20Moura-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-barros-moura-773595261/)
+[![No Land](https://img.shields.io/badge/Building-No%20Land-111111)](https://no-land.net)
 
-Currently working as a **Software Engineer at Siift AI** and building **No Land**, a project exploring flexible GPU cloud computing and low-latency remote gaming.
+</div>
 
-## 🚀 What I'm Building
+---
 
-### 🎮 No Land
+I build software where **applications meet infrastructure**: backend systems, cloud platforms, search/AI, networking, native desktop software, and low-latency systems.
 
-A platform for turning on-demand GPU cloud machines into personal remote gaming computers.
+Currently I work as a **Software Engineer at Siift AI** and independently build **No Land**, an on-demand GPU computing and remote-gaming project.
 
-Rather than giving users access to a predefined game catalog, No Land provisions a real GPU-powered machine and configures the infrastructure required to use it remotely.
+## Selected work
 
-**Engineering areas**
+<table>
+<tr>
+<td width="50%" valign="top">
 
+### 🎮 [No Land](https://github.com/FelipeBarrosCode/no_land)
+
+Turn on-demand GPU cloud machines into personal remote gaming PCs.
+
+**Engineering**
 - GPU cloud orchestration
-- Automated Linux provisioning
-- Sunshine / Moonlight streaming
+- automated Linux provisioning
 - WireGuard networking
-- Low-latency UDP communication
-- NVIDIA GPU configuration
-- Remote storage synchronization
-- Desktop and cross-platform clients
+- Sunshine / Moonlight streaming
+- low-latency audio and media
+- native Rust/Tauri client
 
-**Stack**
+`Rust` `Tauri` `TypeScript` `Linux` `WireGuard` `PipeWire`
 
-`Rust` `Tauri` `React` `TypeScript` `Linux` `WireGuard` `Sunshine` `Moonlight` `PipeWire`
+**[Website →](https://no-land.net)**
 
-→ [Explore No Land](https://github.com/FelipeBarrosCode/no_land)  
-→ [Visit no-land.net](https://no-land.net)
+</td>
+<td width="50%" valign="top">
+
+### 🔎 [SACI Search Engine](https://github.com/FelipeBarrosCode/SACI-search-engine-)
+
+Hybrid semantic + full-text retrieval designed for fast, context-aware search.
+
+**Engineering**
+- TinyBERT embedding pipeline
+- PostgreSQL full-text search
+- pgvector + HNSW
+- Reciprocal Rank Fusion
+- Redis caching
+- instrumented low-latency search
+
+`Python` `Cython` `TinyBERT` `PostgreSQL` `pgvector` `Redis`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 [DevMatrix](https://github.com/FelipeBarrosCode/DevMatrix-)
+
+AI-assisted software architecture and product-planning tool.
+
+**Engineering**
+- structured LLM output
+- project and feature decomposition
+- OpenAPI generation
+- architecture recommendations
+- AI coding-tool handoff
+
+`React` `TypeScript` `Express` `OpenAI` `MongoDB`
+
+</td>
+<td width="50%" valign="top">
+
+### 🏫 [Langara Hacks 2024](https://github.com/FelipeBarrosCode/langarahack2024)
+
+Hackathon-era full-stack music prototype connecting frontend interaction, APIs, and media processing.
+
+**Engineering**
+- React component architecture
+- external API integration
+- Node/Python service workflow
+- audio/media tooling
+
+`React` `Node.js` `Python` `FFmpeg` `Tailwind CSS`
+
+</td>
+</tr>
+</table>
+
+## Production engineering
+
+At **Siift AI**, I work across application development and cloud infrastructure.
+
+<table>
+<tr>
+<td valign="top"><strong>Backend</strong><br/><br/><code>TypeScript</code> <code>Node.js</code> <code>NestJS</code> <code>Python</code> <code>PostgreSQL</code> <code>Redis</code></td>
+<td valign="top"><strong>Cloud</strong><br/><br/><code>AWS</code> <code>ECS Fargate</code> <code>RDS</code> <code>Lambda</code> <code>SQS</code> <code>CloudFront</code> <code>WAF</code> <code>Cognito</code></td>
+</tr>
+<tr>
+<td valign="top"><strong>Frontend / Native</strong><br/><br/><code>React</code> <code>Next.js</code> <code>Tauri</code> <code>Tailwind CSS</code></td>
+<td valign="top"><strong>Engineering</strong><br/><br/><code>Docker</code> <code>GitHub Actions</code> <code>Playwright</code> <code>IaC</code> <code>OAuth</code> <code>Linux</code></td>
+</tr>
+</table>
+
+## Areas I like working on
+
+`Distributed Systems` · `Cloud Infrastructure` · `Networking` · `Performance Engineering` · `Search` · `AI Infrastructure` · `Developer Tooling` · `Low-Latency Applications`
+
+I particularly enjoy projects where understanding the system underneath the application matters as much as building the interface on top of it.
+
+## Community
+
+From 2024–2025 I helped coordinate technical education with the **Langara Computer Science Club**, including recurring programs in web development, robotics, game development, and programming fundamentals.
+
+I also built software supporting club operations and events, including Langara Hacks.
 
 ---
 
-### 🔎 SACI Search Engine
+<div align="center">
 
-A high-performance search system combining semantic retrieval with traditional full-text search.
-
-The system combines machine-learning embeddings with PostgreSQL search infrastructure for fast, context-aware retrieval.
-
-**Engineering areas**
-
-- Semantic search
-- Full-text search
-- Vector retrieval
-- Search ranking
-- Database optimization
-- ML inference optimization
-
-**Stack**
-
-`Python` `Cython` `TinyBERT` `PostgreSQL` `pgvector` `Redis` `TypeScript` `Docker`
-
-→ [Explore SACI](https://github.com/FelipeBarrosCode/SACI-search-engine-)
-
----
-
-## 🏗️ Production Engineering
-
-At **Siift AI**, I work across application and infrastructure engineering.
-
-### Backend
-
-`TypeScript` `Node.js` `NestJS` `Python` `PostgreSQL` `Redis`
-
-### Cloud & Infrastructure
-
-`AWS` `ECS Fargate` `RDS` `ElastiCache` `Lambda` `SQS` `CloudFront` `WAF` `Cognito` `Docker`
-
-### Frontend & Desktop
-
-`React` `Next.js` `Tauri` `Tailwind CSS`
-
-### Engineering
-
-`GitHub Actions` `Playwright` `REST` `SSE` `OAuth` `Infrastructure as Code` `CI/CD` `Linux`
-
----
-
-## 🌱 Community
-
-I previously helped lead technical education initiatives with the **Langara Computer Science Club**.
-
-I coordinated learning programs covering:
-
-- Full-stack web development
-- Robotics
-- Game development
-- Programming fundamentals
-
-I also developed applications supporting club operations and events, including **Langara Hacks 2024**.
-
----
-
-## 🧠 Things I Like Working On
-
-- Distributed systems
-- Cloud infrastructure
-- Networking
-- Performance engineering
-- Search systems
-- AI infrastructure
-- Developer tooling
-- Low-latency applications
-
-I enjoy projects where understanding the system underneath the application matters.
-
----
-
-## 🔗 Connect
+### Build things that make the underlying systems interesting.
 
 [LinkedIn](https://www.linkedin.com/in/felipe-barros-moura-773595261/) · [No Land](https://no-land.net)
+
+</div>
