@@ -1,29 +1,116 @@
-### Hi there 
+# Felipe Barros Moura
 
-**Software Developer | Full-Stack Web Development**  
+**Software Engineer · Backend · Cloud Infrastructure · Distributed Systems · AI**
 
- **Full-Stack Web Developer**  
-Skills: HTML, CSS, JavaScript, TypeScript, Java, React, Next.js, Tailwind CSS, Bootstrap, SQL, PostgreSQL, MongoDB, Node.js, Express.js  
+Based in Vancouver, Canada 🇨🇦
 
- **What I’m working on:**  
-- **Concpt** – an AI-powered project blueprint generator leveraging React, Tailwind, React Flow, Express, Redis, Supabase, Stripe, and OpenAI API prompt engineering.  
-- **Course Planning App** – helping students and institutions organize course planning more efficiently.  
-- Applications for the **Langara Computer Science Club**, including the *resource management portal* for **Langara Hacks 2024** (React, Tailwind, Python backend, QR code scanning, protected routes, and improved UX).  
+I build software across backend systems, cloud infrastructure, AI/search, networking, and native applications.
 
- **Exploring:** AWS · AI & LLM Integration · Framer Motion · Design Patterns · DevOps & CI/CD  
+Currently working as a **Software Engineer at Siift AI** and building **No Land**, a project exploring flexible GPU cloud computing and low-latency remote gaming.
 
- **Passion:** Building meaningful software that makes people’s lives easier and more enjoyable.  
+## 🚀 What I'm Building
 
- **Community Work:**  
-- Leading **Full Stack workshops** for students.  
-- Serving as a **mentor** at weekly co-working sessions.  
+### 🎮 No Land
 
- **Pronouns:** He/Him  
+A platform for turning on-demand GPU cloud machines into personal remote gaming computers.
 
- **Fun fact:** I don’t think Java is as bad as people say it is 😅  
+Rather than giving users access to a predefined game catalog, No Land provisions a real GPU-powered machine and configures the infrastructure required to use it remotely.
 
- **Based in:** Vancouver, BC, Canada  
-[📍 View on Google Maps](https://www.google.com/maps/place/Vancouver,+BC,+Canada/)  
+**Engineering areas**
 
- [Instagram](https://www.instagram.com/felipe_moura03) | 🌐 [LinkedIn](https://www.linkedin.com/in/felipe-barros-moura)  
+- GPU cloud orchestration
+- Automated Linux provisioning
+- Sunshine / Moonlight streaming
+- WireGuard networking
+- Low-latency UDP communication
+- NVIDIA GPU configuration
+- Remote storage synchronization
+- Desktop and cross-platform clients
 
+**Stack**
+
+`Rust` `Tauri` `React` `TypeScript` `Linux` `WireGuard` `Sunshine` `Moonlight` `PipeWire`
+
+→ [Explore No Land](https://github.com/FelipeBarrosCode/no_land)  
+→ [Visit no-land.net](https://no-land.net)
+
+---
+
+### 🔎 SACI Search Engine
+
+A high-performance search system combining semantic retrieval with traditional full-text search.
+
+The system combines machine-learning embeddings with PostgreSQL search infrastructure for fast, context-aware retrieval.
+
+**Engineering areas**
+
+- Semantic search
+- Full-text search
+- Vector retrieval
+- Search ranking
+- Database optimization
+- ML inference optimization
+
+**Stack**
+
+`Python` `Cython` `TinyBERT` `PostgreSQL` `pgvector` `Redis` `TypeScript` `Docker`
+
+→ [Explore SACI](https://github.com/FelipeBarrosCode/SACI-search-engine-)
+
+---
+
+## 🏗️ Production Engineering
+
+At **Siift AI**, I work across application and infrastructure engineering.
+
+### Backend
+
+`TypeScript` `Node.js` `NestJS` `Python` `PostgreSQL` `Redis`
+
+### Cloud & Infrastructure
+
+`AWS` `ECS Fargate` `RDS` `ElastiCache` `Lambda` `SQS` `CloudFront` `WAF` `Cognito` `Docker`
+
+### Frontend & Desktop
+
+`React` `Next.js` `Tauri` `Tailwind CSS`
+
+### Engineering
+
+`GitHub Actions` `Playwright` `REST` `SSE` `OAuth` `Infrastructure as Code` `CI/CD` `Linux`
+
+---
+
+## 🌱 Community
+
+I previously helped lead technical education initiatives with the **Langara Computer Science Club**.
+
+I coordinated learning programs covering:
+
+- Full-stack web development
+- Robotics
+- Game development
+- Programming fundamentals
+
+I also developed applications supporting club operations and events, including **Langara Hacks 2024**.
+
+---
+
+## 🧠 Things I Like Working On
+
+- Distributed systems
+- Cloud infrastructure
+- Networking
+- Performance engineering
+- Search systems
+- AI infrastructure
+- Developer tooling
+- Low-latency applications
+
+I enjoy projects where understanding the system underneath the application matters.
+
+---
+
+## 🔗 Connect
+
+[LinkedIn](https://www.linkedin.com/in/felipe-barros-moura-773595261/) · [No Land](https://no-land.net)
