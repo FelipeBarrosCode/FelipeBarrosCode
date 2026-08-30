@@ -108,12 +108,6 @@ At **Siift AI**, I work across application development and cloud infrastructure.
 </tr>
 </table>
 
-## Areas I like working on
-
-`Distributed Systems` · `Cloud Infrastructure` · `Networking` · `Performance Engineering` · `Search` · `AI Infrastructure` · `Developer Tooling` · `Low-Latency Applications`
-
-I particularly enjoy projects where understanding the system underneath the application matters as much as building the interface on top of it.
-
 ## Community
 
 From 2024–2025 I helped coordinate technical education with the **Langara Computer Science Club**, including recurring programs in web development, robotics, game development, and programming fundamentals.
