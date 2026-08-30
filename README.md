@@ -23,6 +23,78 @@ Currently I work as a **Software Engineer at Siift AI** and independently build 
 <tr>
 <td width="50%" valign="top">
 
+### 🔎 [SACI Search Engine](https://github.com/FelipeBarrosCode/SACI-search-engine-)
+
+Hybrid semantic + full-text retrieval designed for fast, context-aware search.
+
+**Engineering**
+- TinyBERT embedding pipeline
+- PostgreSQL full-text search
+- pgvector + HNSW
+- Reciprocal Rank Fusion
+- Redis caching
+- instrumented low-latency search
+
+`Python` `Cython` `TinyBERT` `PostgreSQL` `pgvector` `Redis`
+
+</td>
+<td width="50%" valign="top">
+
+### ☁️ [JCloud](https://github.com/FelipeBarrosCode/Jcloud-DrTis)
+
+Cloud image storage with secure sharing and fast navigation across deeply nested folders.
+
+**Engineering**
+- PostgreSQL array-lineage folder hierarchy
+- Cognito authentication with Google login
+- group-based sharing and authorization
+- S3 and MinIO object storage
+- expiring signed image URLs
+- Terraform-managed AWS infrastructure
+
+`React` `Bun` `Express` `PostgreSQL` `AWS` `Terraform`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [Clevin](https://github.com/FelipeBarrosCode/Clevin-)
+
+Full-stack document chat application built for AI-assisted customer support.
+
+**Engineering**
+- secure document upload and storage
+- AI chat grounded in uploaded content
+- fine-tuned customer-service model
+- Supabase authentication and persistence
+- JWT-protected Node.js APIs
+- frontend and backend test suites
+
+`React` `Node.js` `Express` `Supabase` `OpenAI` `Vitest`
+
+</td>
+<td width="50%" valign="top">
+
+### 💼 [SIMPLY Job Tracker](https://github.com/FelipeBarrosCode/SIMPLY-JobTracker-)
+
+Chrome extension that captures job applications and organizes the workflow in Google Drive and Sheets.
+
+**Engineering**
+- job-page data extraction
+- Google OAuth integration
+- automatic Drive folder organization
+- Sheets-based application tracking
+- resume and cover-letter uploads
+- configurable application-status workflow
+
+`JavaScript` `Chrome Extensions` `Google Drive API` `Google Sheets API` `OAuth`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🎮 [No Land](https://github.com/FelipeBarrosCode/no_land)
 
 Turn on-demand GPU cloud machines into personal remote gaming PCs.
@@ -41,58 +113,6 @@ Turn on-demand GPU cloud machines into personal remote gaming PCs.
 
 </td>
 <td width="50%" valign="top">
-
-### 🔎 [SACI Search Engine](https://github.com/FelipeBarrosCode/SACI-search-engine-)
-
-Hybrid semantic + full-text retrieval designed for fast, context-aware search.
-
-**Engineering**
-- TinyBERT embedding pipeline
-- PostgreSQL full-text search
-- pgvector + HNSW
-- Reciprocal Rank Fusion
-- Redis caching
-- instrumented low-latency search
-
-`Python` `Cython` `TinyBERT` `PostgreSQL` `pgvector` `Redis`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 [DevMatrix](https://github.com/FelipeBarrosCode/DevMatrix-)
-
-AI-assisted software architecture and product-planning tool.
-
-**Engineering**
-- structured LLM output
-- project and feature decomposition
-- OpenAPI generation
-- architecture recommendations
-- AI coding-tool handoff
-
-`React` `TypeScript` `Express` `OpenAI` `MongoDB`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏫 [Langara Hacks 2024](https://github.com/FelipeBarrosCode/langarahack2024)
-
-Hackathon-era full-stack music prototype connecting frontend interaction, APIs, and media processing.
-
-**Engineering**
-- React component architecture
-- external API integration
-- Node/Python service workflow
-- audio/media tooling
-
-`React` `Node.js` `Python` `FFmpeg` `Tailwind CSS`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
 
 ### 💸 [Mix](https://github.com/FelipeBarrosCode/Mix)
 
