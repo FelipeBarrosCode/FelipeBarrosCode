@@ -91,6 +91,25 @@ Hackathon-era full-stack music prototype connecting frontend interaction, APIs, 
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 💸 [Mix](https://github.com/FelipeBarrosCode/Mix)
+
+Mobile-first, non-custodial USDC payments and asset-exchange app built on Algorand.
+
+**Engineering**
+- non-custodial transaction flows with Pera Wallet signing
+- on-chain USDC transfers and Algorand settlement
+- Tinyman swap routing and transaction generation
+- secure RPC/indexer configuration with endpoint fallback
+- QR-based send, receive, scan, and payment flows
+- mobile-first Next.js application architecture
+
+`TypeScript` `Next.js` `Algorand` `Pera Wallet` `Tinyman` `Zustand`
+
+</td>
+</tr>
 </table>
 
 ## Production engineering
