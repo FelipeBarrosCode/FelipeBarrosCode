@@ -42,7 +42,7 @@ Turns on-demand GPU cloud machines into remote Linux gaming PCs you can stream t
 
 ### 📦 [FastStore](https://github.com/FelipeBarrosCode/fast-store)
 
-FastStore manages access to cloud storage for backups and restores. Files move directly between the app's environment and cloud storage.
+FastStore handles sign-in and grants temporary access to the right cloud storage for a backup or restore. Files travel directly between the machine doing the work and cloud storage, without passing through the API.
 
 The main engine behind it is **Shared Storage**, which handles encrypted backups and restores for both **QuickSave** and **No Land**.
 
