@@ -23,6 +23,36 @@ Currently I work as a **Software Engineer at Siift AI** and independently build 
 <tr>
 <td width="50%" valign="top">
 
+### 🎮 [No Land](https://github.com/FelipeBarrosCode/no_land)
+
+Turns on-demand GPU cloud machines into remote Linux gaming PCs you can stream to your own device.
+
+**Engineering**
+- GPU cloud orchestration and automated Linux provisioning
+- Sunshine / Moonlight streaming with low-latency networking and audio
+- Native Rust/Tauri client
+- Shared Storage for backing up and restoring game and app data
+
+`Rust` `Tauri` `TypeScript` `Linux` `WireGuard` `PipeWire`
+
+**[Website →](https://no-land.net)**
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 [FastStore](https://github.com/FelipeBarrosCode/fast-store)
+
+FastStore manages access to cloud storage for backups and restores. Files move directly between the app's environment and cloud storage.
+
+The main engine behind it is **Shared Storage**, which handles encrypted backups and restores for both **QuickSave** and **No Land**.
+
+The public repository is a high-level technical overview in plain language.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🔎 [SACI Search Engine](https://github.com/FelipeBarrosCode/SACI-search-engine-)
 
 Hybrid semantic + full-text retrieval designed for fast, context-aware search.
@@ -93,26 +123,7 @@ Chrome extension that captures job applications and organizes the workflow in Go
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🎮 [No Land](https://github.com/FelipeBarrosCode/no_land)
-
-Turn on-demand GPU cloud machines into personal remote gaming PCs.
-
-**Engineering**
-- GPU cloud orchestration
-- automated Linux provisioning
-- WireGuard networking
-- Sunshine / Moonlight streaming
-- low-latency audio and media
-- native Rust/Tauri client
-
-`Rust` `Tauri` `TypeScript` `Linux` `WireGuard` `PipeWire`
-
-**[Website →](https://no-land.net)**
-
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 💸 [Mix](https://github.com/FelipeBarrosCode/Mix)
 
