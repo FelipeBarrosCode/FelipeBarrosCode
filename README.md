@@ -106,25 +106,6 @@ Full-stack document chat application built for AI-assisted customer support.
 </td>
 <td width="50%" valign="top">
 
-### 💼 [SIMPLY Job Tracker](https://github.com/FelipeBarrosCode/SIMPLY-JobTracker-)
-
-Chrome extension that captures job applications and organizes the workflow in Google Drive and Sheets.
-
-**Engineering**
-- job-page data extraction
-- Google OAuth integration
-- automatic Drive folder organization
-- Sheets-based application tracking
-- resume and cover-letter uploads
-- configurable application-status workflow
-
-`JavaScript` `Chrome Extensions` `Google Drive API` `Google Sheets API` `OAuth`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
 ### 💸 [Mix](https://github.com/FelipeBarrosCode/Mix)
 
 Mobile-first, non-custodial USDC payments and asset-exchange app built on Algorand.
